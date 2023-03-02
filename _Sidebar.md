@@ -1,4 +1,4 @@
-<h1><a href="https://github.com/liveforone/hypermart/wiki">Project Wiki<a/></h1>
+<h1><a href="https://github.com/liveforone/intelligent_bank_msa/wiki">Project Wiki<a/></h1>
 
 <h1>🚩프로젝트 소개</h1>
 <ul>
