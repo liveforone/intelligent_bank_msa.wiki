@@ -2,7 +2,7 @@
 
 <h1>🚩프로젝트 소개</h1>
 <ul>
-<li><a href="">들어가며</a></li>
+<li><a href="https://github.com/liveforone/intelligent_bank_msa/wiki/%EB%93%A4%EC%96%B4%EA%B0%80%EB%A9%B0">들어가며</a></li>
 </ul>
 
 <h1>📃아키텍처 설계</h1>
