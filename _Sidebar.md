@@ -22,7 +22,7 @@
 
 <h1>🖥데이터간 통신</h1>
 <ul>
-<li><a href="">데이터 통신 전략</a></li>
+<li><a href="https://github.com/liveforone/intelligent_bank_msa/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%86%B5%EC%8B%A0-%EC%A0%84%EB%9E%B5">데이터 통신 전략</a></li>
 <li><a href="">카프카 활용 전략</a></li>
 <li><a href="">Feign Client 활용 전략</a></li>
 </ul>
