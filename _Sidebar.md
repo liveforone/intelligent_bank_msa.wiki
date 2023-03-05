@@ -17,7 +17,7 @@
 <li><a href="https://github.com/liveforone/intelligent_bank_msa/wiki/%EA%B1%B0%EB%9E%98%EB%82%B4%EC%97%AD-%EC%84%9C%EB%B9%84%EC%8A%A4">거래내역서비스</a></li>
 <li><a href="https://github.com/liveforone/intelligent_bank_msa/wiki/%EC%86%A1%EA%B8%88-%EC%84%9C%EB%B9%84%EC%8A%A4">송금서비스</a></li>
 <li><a href="https://github.com/liveforone/intelligent_bank_msa/wiki/ATM-%EC%84%9C%EB%B9%84%EC%8A%A4">ATM서비스</a></li>
-<li><a href="">정산통계서비스</a></li>
+<li><a href="https://github.com/liveforone/intelligent_bank_msa/wiki/%EC%A0%95%EC%82%B0-%ED%86%B5%EA%B3%84-%EC%84%9C%EB%B9%84%EC%8A%A4">정산통계서비스</a></li>
 </ul>
 
 <h1>🖥데이터간 통신</h1>
