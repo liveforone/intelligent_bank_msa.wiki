@@ -36,3 +36,8 @@
   "password": "1357"
 }
 ```
+
+## kafka topic
+* request-increase-balance : 통장 잔액 증가 update command 
+* request-decrease-balance : 통장 잔액 감소 update command
+* request-save-record : 거래내역 insert command
