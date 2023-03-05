@@ -7,7 +7,7 @@
 
 <h1>📃아키텍처 설계</h1>
 <ul>
-<li><a href="">아키텍처 설계 및 마이그레이션 이유</a></li>
+<li><a href="https://github.com/liveforone/intelligent_bank_msa/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%84%A4%EA%B3%84-%EB%B0%8F-%EB%A7%88%EC%9D%B4%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%85%98-%EC%9D%B4%EC%9C%A0">아키텍처 설계 및 마이그레이션 이유</a></li>
 </ul>
 
 <h1>🏢도메인별 위키</h1>
