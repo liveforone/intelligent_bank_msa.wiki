@@ -13,3 +13,8 @@
 * 하나의 http request안에서 feign을 호출하게되면 같은 http method로 전이가 된다. 
 * 따라서 method가 다르다면 feign이 호출되지 않는다.
 * 이 부분을 놓치면 많은 에러를 경험하게 되니 주의하자.
+
+## Feign client의 주의점이 적용되는 곳
+* 바로 circuit breaker의 fallback controller가 그러하다.
+* post로 입력받은 api에 대해 fallback 해주고 싶다면 post로 fallback response 해야한다.
+* rest-api를 사용하는 모든 곳에서는 http method에 주의하고, 상태가 전이된다는 점을 염두하자.
