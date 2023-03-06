@@ -42,6 +42,6 @@
 
 <h1>⛑리팩토링 히스토리</h1>
 <ul>
-<li><a href="">리팩토링1</a></li>
+<li><a href="https://github.com/liveforone/intelligent_bank_msa/wiki/%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%811---%EB%8B%A8%EB%8F%85-repo">리팩토링1 - 단독 repo</a></li>
 <li><a href="">리팩토링2 - msa 이전</a></li>
 </ul>
