@@ -79,3 +79,6 @@ docker run -d -p 8001:8001 --network 네트워크이름 --name user-service yc48
 * data source url같은 부분에서 어떤 포트 번호를 적어야할지 고민이 될 수 있다.
 * localhost가 연결되어있다면 외부, 즉 내 컴퓨터의 포트를,
 * 도커 db가 연결되어있다면 컨테이너의 포트를 적으면된다.
+### cloud에서
+* 클라우드에서 도커를 사용할땐 생성된 이미지를 docker hub에 push 해주어야한다.
+* 클라우드에서는 docker hub에 push된 이미지를 pull해서 사용한다.
