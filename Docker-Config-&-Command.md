@@ -32,10 +32,10 @@ docker run -d --name 이름 -e MYSQL_ROOT_PASSWORD=1111 -p 3308:3306 --network �
 
 docker exec -it db이미지명 bash
 
+mysql -u root -p
+
 CREATE DATABASE DB명 DEFAULT CHARACTER SET utf8 COLLATE utf8_general_ci;
 
-mysql -u root -p
-create database DB이름;
 use DB이름;
 ```
 ### 3. Kafka and Zookeeper
