@@ -49,4 +49,5 @@
 <h1>⛑리팩토링 히스토리</h1>
 <ul>
 <li><a href="https://github.com/liveforone/intelligent_bank_msa/wiki/%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%811---%EB%8B%A8%EB%8F%85-repo">리팩토링1 - 단독 repo</a></li>
+<li><a href="https://github.com/liveforone/intelligent_bank_msa/wiki/%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%812---%ED%95%98%EB%93%9C%EC%BD%94%EB%94%A9-%EC%B5%9C%EC%86%8C%ED%99%94%EC%99%80-%EA%B3%84%EC%B8%B5-%EB%82%98%EB%88%84%EA%B8%B0">리팩토링2 - 하드코딩 최소화와 계층 나누기</a></li>
 </ul>
